@@ -12,6 +12,15 @@ Inspired by **EarTrumpet**, **BetterTrumpet**, and **Volumey** — ships as a st
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="./docs/screenshots/flyout_light.png" width="328" alt="GoTrumpet Tray Flyout (Light)"/><br/>
+  <sub>Compact Win11 Fluent tray flyout with live audio peak meters and device switcher</sub>
+</p>
+
+---
+
 ## Features
 
 - **Volumey-Style Win11 Fluent UI**

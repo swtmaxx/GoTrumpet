@@ -12,6 +12,15 @@
 
 ---
 
+## 界面预览
+
+<p align="center">
+  <img src="./docs/screenshots/flyout_light.png" width="328" alt="GoTrumpet 托盘混音浮窗（浅色）"/><br/>
+  <sub>紧凑型 Win11 Fluent 托盘混音浮窗（内嵌实时电平峰值条与默认设备切换）</sub>
+</p>
+
+---
+
 ## 核心特性
 
 - **Volumey 风格 Win11 Fluent 界面**
