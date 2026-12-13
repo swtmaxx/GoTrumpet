@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Run unit tests
+        run: go test -race -count=1 ./...
+
+      - name: Run Windows vet
+        run: GOOS=windows GOARCH=amd64 go vet ./...
+
+      - name: Install NSIS
+        run: sudo apt-get update && sudo apt-get install -y nsis
+
+      - name: Build Windows artifacts
+        run: go tool mygo build -platform windows/amd64
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: gotrumpet-windows-amd64
+          path: |
+            build/windows-amd64/GoTrumpet.exe
+            build/windows-amd64/gotrumpet-setup-*-amd64.exe
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            build/windows-amd64/GoTrumpet.exe
+            build/windows-amd64/gotrumpet-setup-*-amd64.exe
