@@ -1,0 +1,7 @@
+{
+  "name": "GoTrumpet",
+  "identifier": "com.gotrumpet.mixer",
+  "version": "1.0.0",
+  "icon": "resources/icon.png",
+  "out": "build"
+}
