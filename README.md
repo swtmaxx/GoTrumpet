@@ -14,9 +14,25 @@ Inspired by **EarTrumpet**, **BetterTrumpet**, and **Volumey** — ships as a st
 
 ## Screenshots
 
+<table>
+  <tr>
+    <td align="center"><b>Tray Flyout (Dark)</b></td>
+    <td align="center"><b>Tray Flyout (Light)</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./docs/screenshots/flyout_dark.png" width="328" alt="GoTrumpet Tray Flyout (Dark)"/></td>
+    <td align="center"><img src="./docs/screenshots/flyout_light.png" width="328" alt="GoTrumpet Tray Flyout (Light)"/></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="./docs/screenshots/flyout_light.png" width="328" alt="GoTrumpet Tray Flyout (Light)"/><br/>
-  <sub>Compact Win11 Fluent tray flyout with live audio peak meters and device switcher</sub>
+  <img src="./docs/screenshots/main_mixer_dark.png" width="760" alt="Audio Mixer Window"/><br/>
+  <sub>Win11 Fluent sidebar mixer with live green audio peak meters, volume locking, and per-app output routing</sub>
+</p>
+
+<p align="center">
+  <img src="./docs/screenshots/main_hotkeys_dark.png" width="760" alt="Hotkey & Tray Wheel Settings"/><br/>
+  <sub>Tray wheel stepping and click-to-record global hotkeys</sub>
 </p>
 
 ---

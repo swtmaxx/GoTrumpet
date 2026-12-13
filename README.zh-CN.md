@@ -14,9 +14,25 @@
 
 ## 界面预览
 
+<table>
+  <tr>
+    <td align="center"><b>托盘混音浮窗（深色）</b></td>
+    <td align="center"><b>托盘混音浮窗（浅色）</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./docs/screenshots/flyout_dark.png" width="328" alt="GoTrumpet 托盘混音浮窗（深色）"/></td>
+    <td align="center"><img src="./docs/screenshots/flyout_light.png" width="328" alt="GoTrumpet 托盘混音浮窗（浅色）"/></td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="./docs/screenshots/flyout_light.png" width="328" alt="GoTrumpet 托盘混音浮窗（浅色）"/><br/>
-  <sub>紧凑型 Win11 Fluent 托盘混音浮窗（内嵌实时电平峰值条与默认设备切换）</sub>
+  <img src="./docs/screenshots/main_mixer_dark.png" width="760" alt="音频混音器主界面"/><br/>
+  <sub>Fluent 侧边栏音频混音器（滑块内嵌实时电平峰值条、应用音量锁定与输出设备路由）</sub>
+</p>
+
+<p align="center">
+  <img src="./docs/screenshots/main_hotkeys_dark.png" width="760" alt="快捷键与托盘滚轮设置"/><br/>
+  <sub>托盘滚轮步进与点击录制全局快捷键</sub>
 </p>
 
 ---
